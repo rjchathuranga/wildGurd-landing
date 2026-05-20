@@ -1,0 +1,472 @@
+/* ================= SMOOTH SCROLL ================= */
+html {
+
+  scroll-behavior: smooth;
+}
+
+/* ================= BODY ================= */
+body {
+
+  margin: 0;
+  padding: 0;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  overflow-x: hidden;
+
+  background:
+    linear-gradient(
+      rgba(0, 23, 41, 0.82),
+      rgba(0, 23, 41, 0.82)
+    ),
+    url("https://images.unsplash.com/photo-1511497584788-876760111969?q=80&w=1800&auto=format&fit=crop");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* ================= MAIN ================= */
+.main-container {
+
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 70px;
+
+  position: sticky;
+  top: 0;
+
+  backdrop-filter: blur(10px);
+
+  z-index: 1000;
+}
+
+/* ================= LOGO ================= */
+.logo {
+
+  color: white;
+
+  font-size: 34px;
+
+  font-weight: bold;
+}
+
+/* ================= NAV BUTTONS ================= */
+.nav-buttons {
+
+  display: flex;
+
+  gap: 15px;
+}
+
+/* ================= BUTTONS ================= */
+.login-btn,
+.register-btn {
+
+  background: #67d0ff;
+
+  color: #001729;
+
+  border: none;
+
+  padding: 12px 26px;
+
+  border-radius: 30px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.4s ease;
+}
+
+/* ================= BUTTON HOVER ================= */
+.login-btn:hover,
+.register-btn:hover {
+
+  transform: scale(1.1);
+
+  box-shadow: 0 0 20px #67d0ff;
+}
+
+/* ================= PAGE 1 ================= */
+.hero-section {
+
+  min-height: 90vh;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 70px;
+
+  gap: 35px;
+}
+
+/* ================= GLASS BOX ================= */
+.glass-box {
+
+  width: 45%;
+
+  padding: 35px;
+
+  border-radius: 35px;
+
+  background: rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255,255,255,0.15);
+
+  color: white;
+}
+
+/* ================= TITLE ================= */
+.glass-box h1 {
+
+  font-size: 50px;
+
+  line-height: 1.2;
+}
+
+/* ================= TEXT ================= */
+.glass-box p {
+
+  margin-top: 20px;
+
+  font-size: 17px;
+
+  line-height: 1.8;
+
+  color: #dfefff;
+}
+
+/* ================= EXPLORE BUTTON ================= */
+.explore-btn {
+
+  margin-top: 25px;
+
+  background: #67d0ff;
+
+  color: #001729;
+
+  border: none;
+
+  padding: 14px 28px;
+
+  border-radius: 30px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.4s ease;
+}
+
+/* ================= BUTTON HOVER ================= */
+.explore-btn:hover {
+
+  transform: scale(1.08);
+}
+
+/* ================= SLIDER ================= */
+.slider-wrapper {
+
+  width: 42%;
+
+  height: 500px;
+
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: 35px;
+}
+
+/* ================= IMAGE ================= */
+.slider-image {
+
+  position: absolute;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  opacity: 0;
+
+  transform: scale(1.08);
+
+  transition:
+    opacity 1.8s ease-in-out,
+    transform 2s ease-in-out;
+}
+
+/* ================= ACTIVE IMAGE ================= */
+.slider-image.active {
+
+  opacity: 1;
+
+  transform: scale(1);
+}
+
+/* ================= PAGE 2 ================= */
+.second-page {
+
+  padding: 10px 50px 20px;
+}
+
+/* ================= PROPOSAL SECTION ================= */
+.proposal-section {
+
+  color: white;
+}
+
+/* ================= SECTION TITLE ================= */
+.section-title {
+
+  text-align: center;
+
+  font-size: 45px;
+
+  margin-bottom: 25px;
+}
+
+/* ================= CARDS CONTAINER ================= */
+.cards-container {
+
+  display: flex;
+
+  gap: 20px;
+
+  overflow-x: auto;
+
+  padding:
+    25px 10px 25px 10px;
+
+  scroll-behavior: smooth;
+}
+
+/* ================= CARD ================= */
+.proposal-card {
+
+  min-width: 280px;
+
+  padding: 30px;
+
+  border-radius: 30px;
+
+  background: rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255,255,255,0.15);
+
+  transition: 0.4s ease;
+
+  color: white;
+
+  overflow: hidden;
+
+  cursor: pointer;
+}
+
+/* ================= CARD TITLE ================= */
+.proposal-card h2 {
+
+  transition: 0.4s ease;
+}
+
+/* ================= CARD TEXT ================= */
+.proposal-card p {
+
+  transition: 0.4s ease;
+
+  line-height: 1.7;
+}
+
+/* ================= TEXT HOVER EFFECT ================= */
+.proposal-card:hover h2 {
+
+  transform: scale(1.08);
+
+  color: #67d0ff;
+}
+
+/* ================= PARAGRAPH HOVER EFFECT ================= */
+.proposal-card:hover p {
+
+  transform: scale(1.05);
+
+  color: #dff6ff;
+}
+
+/* ================= ABOUT SECTION ================= */
+.about-section {
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding-top: 40px;
+
+  gap: 30px;
+}
+
+/* ================= ABOUT BOX ================= */
+.about-box {
+
+  width: 45%;
+
+  padding: 35px;
+
+  border-radius: 30px;
+
+  background: rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255,255,255,0.15);
+
+  color: white;
+}
+
+/* ================= FEEDBACK BOX ================= */
+.feedback-box {
+
+  width: 40%;
+
+  padding: 35px;
+
+  border-radius: 30px;
+
+  background: rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255,255,255,0.15);
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+/* ================= INPUTS ================= */
+.feedback-box input,
+.feedback-box textarea {
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 15px;
+
+  outline: none;
+}
+
+/* ================= TEXTAREA ================= */
+.feedback-box textarea {
+
+  height: 120px;
+
+  resize: none;
+}
+
+/* ================= FEEDBACK BUTTON ================= */
+.feedback-box button {
+
+  background: #67d0ff;
+
+  color: #001729;
+
+  border: none;
+
+  padding: 14px;
+
+  border-radius: 20px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.4s ease;
+}
+
+/* ================= BUTTON HOVER ================= */
+.feedback-box button:hover {
+
+  transform: scale(1.05);
+}
+
+/* ================= FOOTER ================= */
+.footer {
+
+  text-align: center;
+
+  color: white;
+
+  padding-top: 30px;
+
+  font-size: 13px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media screen and (max-width: 950px) {
+
+  .hero-section,
+  .about-section {
+
+    flex-direction: column;
+  }
+
+  .glass-box,
+  .slider-wrapper,
+  .about-box,
+  .feedback-box {
+
+    width: 100%;
+  }
+
+  .glass-box h1 {
+
+    font-size: 40px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+
+  .navbar {
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    padding: 20px;
+  }
+
+  .hero-section,
+  .second-page {
+
+    padding: 20px;
+  }
+
+  .glass-box h1 {
+
+    font-size: 32px;
+  }
+
+  .slider-wrapper {
+
+    height: 380px;
+  }
+}
